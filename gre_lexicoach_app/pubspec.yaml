@@ -1,0 +1,57 @@
+name: gre_lexicoach_app
+description: Private GRE vocabulary revision app with spaced repetition.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # SQLite driver for both the WordNet DB and the app DB
+  sqflite: ^2.3.3
+
+  # Locate device filesystem paths (documents directory)
+  path_provider: ^2.1.3
+
+  # Dart path string utilities
+  path: ^1.9.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Speech-to-text for voice review (Phase 5)
+  # Uses Android's native SpeechRecognizer — works offline on modern devices.
+  # 7.x removes the deprecated V1 Android embedding (Registrar) that broke
+  # compilation when dependency resolution landed on 6.6.0.
+  speech_to_text: ^7.0.0
+
+  # Runtime permission requests (microphone for voice review)
+  permission_handler: ^11.3.1
+
+  # Gemini AI validation (Phase 6)
+  # Raw HTTP client — gives full control over the request/response so we can
+  # see exact HTTP status codes and response bodies when debugging.
+  # The google_generative_ai SDK was replaced because it hid errors behind
+  # opaque exception types that made diagnosis impossible.
+  http: ^1.0.0
+
+  # Secure storage for the Gemini API key (backed by Android Keystore)
+  flutter_secure_storage: ^9.2.2
+
+  # Key-value storage for non-sensitive settings (model name, AI toggle, etc.)
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/db/wordnet_app.db

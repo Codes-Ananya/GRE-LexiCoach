@@ -1,0 +1,76 @@
+# ============================================================
+# GRE LexiCoach — .gitignore
+# ============================================================
+
+# ------------------------------------------------------------
+# Flutter / Dart
+# ------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# ------------------------------------------------------------
+# Android
+# ------------------------------------------------------------
+**/android/.gradle/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+**/*.keystore
+**/*.jks
+
+# ------------------------------------------------------------
+# iOS
+# ------------------------------------------------------------
+**/ios/.symlinks/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/Pods/
+
+# ------------------------------------------------------------
+# Web / Desktop (not targets for this app)
+# ------------------------------------------------------------
+**/web/
+**/linux/
+**/macos/
+**/windows/
+
+# ------------------------------------------------------------
+# Large reference database (dev-only copy; app ships assets/db/)
+# ------------------------------------------------------------
+reference_db/
+
+# ------------------------------------------------------------
+# IDEs
+# ------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ------------------------------------------------------------
+# Secrets
+# (API keys are stored in flutter_secure_storage at runtime,
+#  never in source — this is a belt-and-suspenders reminder)
+# ------------------------------------------------------------
+**/.env
+**/secrets.dart
