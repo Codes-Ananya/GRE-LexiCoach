@@ -162,6 +162,21 @@ The API key is stored in Android Keystore via `flutter_secure_storage` — never
 
 ---
 
+## Download & Install (Pre-built APK)
+
+A ready-to-install APK is available on the [Releases page](https://github.com/Codes-Ananya/GRE-LexiCoach/releases/latest) — no build tools required.
+
+**Direct download:** [app-release.apk (v1.0.0)](https://github.com/Codes-Ananya/GRE-LexiCoach/releases/download/v1.0.0/app-release.apk)
+
+**To install:**
+1. Download the APK to your Android device
+2. Go to **Settings → Apps → Install unknown apps** and allow installs from your browser or file manager
+3. Open the downloaded APK and tap **Install**
+
+> Tested on Samsung Galaxy S21+ (Android 14). Requires Android 5.0 (API 21) or higher.
+
+---
+
 ## Building from Source
 
 ### Prerequisites
