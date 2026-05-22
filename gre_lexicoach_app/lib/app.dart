@@ -7,6 +7,7 @@ import 'screens/add_words/add_words_screen.dart';
 import 'screens/word_list/word_list_screen.dart';
 import 'screens/stats/stats_screen.dart';
 import 'screens/settings/settings_screen.dart';
+import 'screens/word_challenge/word_challenge_screen.dart';
 
 class GRELexiCoachApp extends StatelessWidget {
   const GRELexiCoachApp({super.key});
@@ -37,9 +38,9 @@ class GRELexiCoachApp extends StatelessWidget {
 }
 
 // ---------------------------------------------------------------------------
-// 5-tab navigation shell
+// 6-tab navigation shell
 // ---------------------------------------------------------------------------
-// Tabs:  0 Home  |  1 Add Words  |  2 My Words  |  3 Stats  |  4 Settings
+// Tabs:  0 Home  |  1 Add  |  2 Explore  |  3 Words  |  4 Stats  |  5 Settings
 // ---------------------------------------------------------------------------
 
 class MainNavigation extends StatefulWidget {
@@ -63,9 +64,10 @@ class _MainNavigationState extends State<MainNavigation> {
     final screens = [
       HomeScreen(
         onGoToAddWords: () => setState(() => _currentIndex = 1),
-        onGoToWordList: () => setState(() => _currentIndex = 2),
+        onGoToWordList: () => setState(() => _currentIndex = 3),
       ),
       const AddWordsScreen(),
+      const WordChallengeScreen(),
       const WordListScreen(),
       const StatsScreen(),
       const SettingsScreen(),
@@ -92,6 +94,11 @@ class _MainNavigationState extends State<MainNavigation> {
             icon: Icon(Icons.add_circle_outline),
             selectedIcon: Icon(Icons.add_circle, color: AppColors.primary),
             label: 'Add',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.explore_outlined),
+            selectedIcon: Icon(Icons.explore, color: Color(0xFF00695C)),
+            label: 'Explore',
           ),
           NavigationDestination(
             icon: Icon(Icons.list_alt_outlined),

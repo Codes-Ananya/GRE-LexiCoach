@@ -6,6 +6,7 @@ import '../../data/models/user_word.dart';
 import '../../providers/user_word_provider.dart';
 import '../review/review_screen.dart';
 import '../spoken_review/spoken_review_screen.dart';
+import '../word_challenge/word_challenge_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   /// Called when the user taps "Add Words" — switches to the Add Words tab.
@@ -250,6 +251,22 @@ class _HomeBody extends StatelessWidget {
           enabled: weakWords.isNotEmpty,
           onTap: () =>
               _startFlashcardReview(context, weakWords, 'Weak Words Review'),
+        ),
+        const SizedBox(height: 8),
+
+        // ── Word Challenge ─────────────────────────────────────────────────
+        _ActionButton(
+          label: 'Word Challenge',
+          subtitle: 'Explore random GRE words from the dictionary',
+          icon: Icons.explore,
+          color: const Color(0xFF00695C),
+          enabled: true,
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (_) => const WordChallengeScreen(),
+            ),
+          ),
         ),
         const SizedBox(height: 12),
 
