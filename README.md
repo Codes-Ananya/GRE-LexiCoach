@@ -1,16 +1,13 @@
 # GRE LexiCoach
 
-> A private, offline-first Android vocabulary app for serious GRE preparation — built with Flutter, powered by WordNet, and enhanced with optional Gemini AI validation.
+I built GRE LexiCoach as an offline-first Android vocabulary trainer. You can find words in a bundled WordNet dictionary, build a personal list, and practice with flashcards or spoken recall. The Explore tab lets you discover and quiz yourself on words before adding them.
 
----
+**[Try it on Android · download the latest APK](https://github.com/Codes-Ananya/GRE-LexiCoach/releases/latest)**
 
-## Overview
+![Study workflow diagram showing WordNet lookup, a personal word list, and scheduled review](docs/study-workflow.svg)
 
-GRE LexiCoach is a personal spaced-repetition vocabulary trainer designed for intensive GRE prep. It lets you build your own curated word list, review flashcards with a proven SRS algorithm, practise spoken recall using your voice, and optionally validate your answers with Gemini AI — all without an internet connection for the core features.
+**Design decision.** I separated the read-only WordNet dictionary from the writable SQLite database for study progress. Lookup and flashcard scheduling work locally. Optional Gemini feedback for spoken answers requires internet access and a user-supplied API key.
 
-The app is **sideloaded only** (no Play Store distribution). It is built for one user, optimised for daily use on Android.
-
----
 
 ## Features
 
@@ -22,7 +19,7 @@ The app is **sideloaded only** (no Play Store distribution). It is built for one
 
 ### Spaced Repetition Review
 - **Flashcard review** with flip animation (front: word; back: definition + synonyms + antonyms)
-- **4-button rating** — Again / Hard / Good / Easy with SM-2-style interval scheduling
+- **4-button rating** — Again / Hard / Good / Easy with fixed-interval scheduling
 - **Automatic status progression** — word status updates after every rating
 - **Session summary** — breakdown of today's ratings after each session
 
@@ -137,12 +134,12 @@ The WordNet DB is copied from app assets to the device's documents directory on 
 
 ### Spaced repetition
 
-Fixed-interval SM-2-style scheduling:
+Fixed intervals from the most recent review:
 
 | Rating | Next review |
 |---|---|
-| Again | +10 minutes |
-| Hard | +1 day |
+| Again | Next day |
+| Hard | Next day |
 | Good | +3 days |
 | Easy | +7 days |
 
@@ -166,7 +163,7 @@ The API key is stored in Android Keystore via `flutter_secure_storage` — never
 
 A ready-to-install APK is available on the [Releases page](https://github.com/Codes-Ananya/GRE-LexiCoach/releases/latest) — no build tools required.
 
-**Direct download:** [app-release.apk (v1.0.0)](https://github.com/Codes-Ananya/GRE-LexiCoach/releases/download/v1.0.0/app-release.apk)
+**Direct download:** [app-release.apk](https://github.com/Codes-Ananya/GRE-LexiCoach/releases/latest/download/app-release.apk)
 
 **To install:**
 1. Download the APK to your Android device

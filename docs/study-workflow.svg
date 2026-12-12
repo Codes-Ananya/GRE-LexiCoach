@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="212" viewBox="0 0 760 212" role="img" aria-labelledby="title description">
+  <title id="title">GRE LexiCoach study workflow</title>
+  <desc id="description">Look up a word locally in WordNet, add it to your personal list, and rate your recall to schedule the next review.</desc>
+  <rect width="760" height="212" rx="16" fill="#101c27"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="28" y="45" fill="#fff" font-size="23" font-weight="700">A vocabulary session</text>
+    <g fill="#203749">
+      <rect x="28" y="69" width="216" height="107" rx="12"/>
+      <rect x="272" y="69" width="216" height="107" rx="12"/>
+      <rect x="516" y="69" width="216" height="107" rx="12"/>
+    </g>
+    <g fill="#9aeee1" font-size="17" font-weight="700">
+      <text x="46" y="110">Look up a word</text>
+      <text x="290" y="110">Add to your list</text>
+      <text x="534" y="110">Rate your recall</text>
+    </g>
+    <g fill="#e6edf3" font-size="14">
+      <text x="46" y="141">Bundled WordNet dictionary</text>
+      <text x="290" y="141">Personal SQLite database</text>
+      <text x="534" y="141">Schedule the next review</text>
+    </g>
+  </g>
+  <path d="M251 122h13m-5-5 5 5-5 5m236-5h13m-5-5 5 5-5 5" fill="none" stroke="#9aeee1" stroke-width="2"/>
+</svg>
